@@ -1,27 +1,27 @@
 {
  "title": "DAC Census",
  "source": "IEEE Xplore API (records collected by adc-census)",
- "updated": "2026-11-15",
+ "updated": "2026-12-15",
  "coverage_from": "1997-01",
  "coverage_to": "2026-10",
- "total": 859,
- "core": 529,
+ "total": 870,
+ "core": 533,
  "by_venue": {
-  "TCAS-I": 68,
+  "TCAS-I": 69,
+  "ESSCIRC": 41,
   "TVLSI": 31,
   "JSSC": 109,
   "VLSI": 38,
   "CICC": 47,
   "ISSCC": 81,
+  "TCAS-II": 79,
   "SSC-L": 10,
-  "TCAS-II": 78,
-  "ESSCIRC": 39,
   "Access": 14,
   "A-SSCC": 14
  },
  "by_type": {
-  "Nyquist": 408,
-  "Oversampling": 121
+  "Nyquist": 410,
+  "Oversampling": 123
  },
- "last_run_new": 4
+ "last_run_new": 11
 }
